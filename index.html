@@ -9,8 +9,8 @@
 <link rel="apple-touch-icon" href="icon.svg">
 <title>JCL WMS</title>
 <style>
-:root{--bg:#EAEFF2;--card:#fff;--ink:#16252E;--mute:#5B6B75;--brand:#0F4C68;--accent:#F2B01E;--line:#CBD5DB;--bad:#B3261E}
-@media(prefers-color-scheme:dark){:root{--bg:#10191F;--card:#1A2831;--ink:#E8EEF1;--mute:#9AAAB4;--brand:#5FB4D6;--line:#2E404B}}
+:root{--bg:#EAEFF2;--card:#fff;--ink:#16252E;--mute:#5B6B75;--brand:#0F4C68;--accent:#F04D24;--line:#CBD5DB;--bad:#B3261E}
+@media(prefers-color-scheme:dark){:root{--bg:#10191F;--card:#1A2831;--ink:#E8EEF1;--mute:#9AAAB4;--brand:#034DA2;--line:#2E404B}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 header{background:#0F4C68;color:#fff;padding:18px 16px;border-bottom:6px solid var(--accent)}
@@ -76,7 +76,7 @@ const $=id=>document.getElementById(id), n=id=>Math.floor(Number($(id).value)||0
 const out=$('out');
 function show(h){out.innerHTML=h;out.hidden=false;out.scrollIntoView({behavior:'smooth',block:'nearest'})}
 function plural(v,s,p){return v+' '+(v===1?s:p)}
-const COR=['#0F4C68','#1F7A9E','#5FB4D6','#A9DBEC'];
+const COR=['#0F4C68','#1F7A9E','#034DA2','#A9DBEC'];
 function grafico(P,pos){
   const cap=pos*NIV, ruas=Math.ceil(P/cap), H=150; let bars='';
   for(let r=0;r<ruas;r++){
